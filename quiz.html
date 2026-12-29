@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quiz de 12 questions sur la programmation web : HTML, CSS, JavaScript et HTTP.">
+  <meta name="author" content="Sami Ben Ameur">
+  <title>Quiz — Sami Ben Ameur</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <!-- ===== En-tête commun ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">SB</span>
+        <span class="brand-text"><strong>Sami Ben Ameur</strong><small>Élève ingénieur en Génie Informatique — IIT Sfax</small></span>
+      </a>
+      <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    </div>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul class="container">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="experiences.html">Stages</a></li>
+        <li><a href="manifestations.html">Vie associative</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+        <li><a href="temoignage.html">Témoignage</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Contenu de la page ===== -->
+  <main id="contenu">
+    <section class="page-title">
+      <div class="container">
+        <h1>Quiz : la programmation web</h1>
+        <p>12 questions sur HTML, CSS, JavaScript et le fonctionnement du Web. Répondez à toutes les questions puis cliquez sur « Valider ».</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="quiz-titre">
+      <div class="container deux-colonnes">
+        <div>
+          <h2 id="quiz-titre">Questions</h2>
+
+          <section class="resultat" id="resultat" aria-labelledby="resultat-titre" hidden>
+            <h3 id="resultat-titre">Votre résultat</h3>
+            <p class="note" id="note">0 / 12</p>
+            <p id="pourcentage"></p>
+            <p id="appreciation"></p>
+            <p class="muted">La correction de chaque question est affichée ci-dessous.</p>
+          </section>
+
+          <form class="quiz" id="form-quiz" novalidate>
+            <div id="questions"></div>
+            <p class="message-etat" id="message-quiz" role="status" aria-live="polite"></p>
+            <div class="boutons">
+              <button class="btn btn-principal" type="submit" id="bouton-valider">Valider mes réponses</button>
+              <button class="btn btn-secondaire" type="button" id="bouton-recommencer">Recommencer</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="card card-alt" aria-labelledby="regles-titre">
+          <h3 id="regles-titre">Règles</h3>
+          <ol>
+            <li>12 questions, 4 propositions chacune.</li>
+            <li>Une seule bonne réponse par question.</li>
+            <li>Toutes les questions doivent avoir une réponse.</li>
+            <li>La note sur 12, le pourcentage et la correction s'affichent après la validation.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pied de page commun ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="annee">2026</span> Sami Ben Ameur — Portfolio réalisé en HTML5, CSS3 et JavaScript, IIT Sfax, 2026-2027.</p>
+      <p><a href="https://www.linkedin.com/in/sami-benameur" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/benameursami408-hue" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Stages de Sami Ben Ameur : stage de fin d'études et stage chez EDI Solutions.">
+  <meta name="author" content="Sami Ben Ameur">
+  <title>Stages — Sami Ben Ameur</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <!-- ===== En-tête commun ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">SB</span>
+        <span class="brand-text"><strong>Sami Ben Ameur</strong><small>Élève ingénieur en Génie Informatique — IIT Sfax</small></span>
+      </a>
+      <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    </div>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul class="container">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="experiences.html" aria-current="page">Stages</a></li>
+        <li><a href="manifestations.html">Vie associative</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="temoignage.html">Témoignage</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Contenu de la page ===== -->
+  <main id="contenu">
+    <section class="page-title">
+      <div class="container">
+        <h1>Stages et expériences</h1>
+        <p>Deux stages en développement web et logiciel, réalisés pendant la licence.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="stages-titre">
+      <div class="container">
+        <h2 id="stages-titre">Stages</h2>
+
+        <article class="card stage" aria-labelledby="stage-pfe">
+          <span class="badge">Stage de fin d'études (licence)</span>
+          <h3 id="stage-pfe">Site de service après-vente et de suivi des réclamations</h3>
+          <dl class="details">
+            <dt>Entreprise</dt><dd><span>ASM</span></dd>
+            <dt>Lieu</dt><dd><span>Sfax</span></dd>
+            <dt>Durée</dt><dd>5 mois</dd>
+            <dt>Objectif</dt><dd>Concevoir et développer un site web de service après-vente permettant le dépôt et le suivi des réclamations.</dd>
+            <dt>Travail réalisé</dt>
+            <dd>
+              <ul>
+                <li>Backend en .NET basé sur une architecture microservices.</li>
+                <li>Communication entre services orientée événements (event-driven) avec RabbitMQ.</li>
+                <li>Interface utilisateur (front-end) en React.</li>
+                <li>Conteneurisation avec Docker et orchestration avec Kubernetes (K8s).</li>
+                <li>Gestion des versions avec Git.</li>
+              </ul>
+            </dd>
+            <dt>Technologies</dt><dd><ul class="tags"><li>.NET</li><li>Microservices</li><li>RabbitMQ</li><li>React</li><li>Docker</li><li>Kubernetes</li><li>Git</li></ul></dd>
+          </dl>
+        </article>
+
+        <article class="card stage" aria-labelledby="stage-edi">
+          <span class="badge">Stage</span>
+          <h3 id="stage-edi">Application web de suivi d'entraînements (fitness)</h3>
+          <dl class="details">
+            <dt>Entreprise</dt><dd>EDI Solutions</dd>
+            <dt>Lieu</dt><dd><span>Sfax</span></dd>
+            <dt>Durée</dt><dd><span>2 mois</span></dd>
+            <dt>Objectif</dt><dd>Développer une application web de suivi d'entraînements (fitness).</dd>
+            <dt>Travail réalisé</dt><dd>Développement en ASP.NET Core MVC avec Entity Framework Core.</dd>
+            <dt>Technologies</dt><dd><ul class="tags"><li>ASP.NET Core MVC</li><li>Entity Framework Core</li><li>C#</li></ul></dd>
+          </dl>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pied de page commun ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="annee">2026</span> Sami Ben Ameur — Portfolio réalisé en HTML5, CSS3 et JavaScript, IIT Sfax, 2026-2027.</p>
+      <p><a href="https://www.linkedin.com/in/sami-benameur" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/benameursami408-hue" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>

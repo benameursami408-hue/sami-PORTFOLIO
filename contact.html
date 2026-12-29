@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contacter Sami Ben Ameur par email, téléphone ou LinkedIn.">
+  <meta name="author" content="Sami Ben Ameur">
+  <title>Contact — Sami Ben Ameur</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <!-- ===== En-tête commun ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">SB</span>
+        <span class="brand-text"><strong>Sami Ben Ameur</strong><small>Élève ingénieur en Génie Informatique — IIT Sfax</small></span>
+      </a>
+      <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    </div>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul class="container">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="experiences.html">Stages</a></li>
+        <li><a href="manifestations.html">Vie associative</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="temoignage.html">Témoignage</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Contenu de la page ===== -->
+  <main id="contenu">
+    <section class="page-title">
+      <div class="container">
+        <h1>Contact</h1>
+        <p>Une question, une proposition de stage ou de projet ? Écrivez-moi avec ce formulaire.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-titre">
+      <div class="container deux-colonnes">
+        <div>
+          <h2 id="form-titre">Envoyer un message</h2>
+          <p class="muted">Le formulaire prépare l'email dans votre logiciel de messagerie ; il suffit ensuite de cliquer sur « Envoyer ».</p>
+          <form class="form" id="form-contact" novalidate>
+            <div class="form-ligne">
+              <div>
+                <label for="nom">Nom complet</label>
+                <input type="text" id="nom" name="nom" autocomplete="name" required>
+                <p class="erreur" id="nom-erreur" aria-live="polite"></p>
+              </div>
+              <div>
+                <label for="email">Adresse email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+                <p class="erreur" id="email-erreur" aria-live="polite"></p>
+              </div>
+            </div>
+            <div>
+              <label for="sujet">Sujet</label>
+              <select id="sujet" name="sujet" required>
+                <option value="">— Choisir un sujet —</option>
+                <option>Proposition de stage</option>
+                <option>Collaboration sur un projet</option>
+                <option>Question sur mon parcours</option>
+                <option>Autre</option>
+              </select>
+              <p class="erreur" id="sujet-erreur" aria-live="polite"></p>
+            </div>
+            <div>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="7" required></textarea>
+              <p class="erreur" id="message-erreur" aria-live="polite"></p>
+            </div>
+            <p class="message-etat" id="etat-contact" role="status" aria-live="polite"></p>
+            <div class="boutons">
+              <button class="btn btn-principal" type="submit">Envoyer</button>
+              <button class="btn btn-secondaire" type="reset">Effacer</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="card card-alt" aria-labelledby="coord-titre">
+          <h3 id="coord-titre">Coordonnées</h3>
+          <ul class="infos">
+            <li><strong>Email</strong><a href="mailto:benameursami52@gmail.com">benameursami52@gmail.com</a></li>
+            <li><strong>Téléphone</strong><a href="tel:+21627882323">+216 27 882 323</a></li>
+            <li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/sami-benameur" target="_blank" rel="noopener noreferrer">linkedin.com/in/sami-benameur</a></li>
+            <li><strong>GitHub</strong><a href="https://github.com/benameursami408-hue" target="_blank" rel="noopener noreferrer">github.com/benameursami408-hue</a></li>
+            <li><strong>Adresse</strong>Cité Jardin, Sfax, Tunisie</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pied de page commun ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="annee">2026</span> Sami Ben Ameur — Portfolio réalisé en HTML5, CSS3 et JavaScript, IIT Sfax, 2026-2027.</p>
+      <p><a href="https://www.linkedin.com/in/sami-benameur" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/benameursami408-hue" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>

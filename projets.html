@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Matières étudiées et projets réalisés par Sami Ben Ameur.">
+  <meta name="author" content="Sami Ben Ameur">
+  <title>Matières et projets — Sami Ben Ameur</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <!-- ===== En-tête commun ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">SB</span>
+        <span class="brand-text"><strong>Sami Ben Ameur</strong><small>Élève ingénieur en Génie Informatique — IIT Sfax</small></span>
+      </a>
+      <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    </div>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul class="container">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="experiences.html">Stages</a></li>
+        <li><a href="manifestations.html">Vie associative</a></li>
+        <li><a href="projets.html" aria-current="page">Projets</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="temoignage.html">Témoignage</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Contenu de la page ===== -->
+  <main id="contenu">
+    <section class="page-title">
+      <div class="container">
+        <h1>Matières et projets</h1>
+        <p>Les matières de l'année et les projets que j'ai réalisés en cours, en stage et en autonomie.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="matieres-titre">
+      <div class="container">
+        <h2 id="matieres-titre">Matières étudiées</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>1ère année du cycle ingénieur — 2026-2027</caption>
+            <thead>
+              <tr><th scope="col">Matière</th><th scope="col">Notions principales</th><th scope="col">Travaux pratiques / projet</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Programmation web</td><td>HTML5, CSS3, JavaScript, formulaires, responsive design</td><td>Mini-projet : réalisation de ce portfolio</td></tr>
+              <tr><td><span class="a-completer">à compléter</span></td><td><span class="a-completer">à compléter</span></td><td><span class="a-completer">à compléter</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="projets-titre">
+      <div class="container">
+        <h2 id="projets-titre">Projets réalisés</h2>
+        <div class="grille">
+          <article class="card">
+            <span class="badge">Projet de fin d'études</span>
+            <h3>Site de service après-vente et de suivi des réclamations</h3>
+            <p>Plateforme de gestion du service après-vente et de suivi des réclamations, réalisée pendant le stage PFE de 5 mois.</p>
+            <ul class="tags"><li>.NET (microservices)</li><li>RabbitMQ</li><li>React</li><li>Docker</li><li>Kubernetes</li><li>Git</li></ul>
+          </article>
+          <article class="card">
+            
+            <h3>Jeu vidéo de course 3D</h3>
+            <p>Conception et développement d'un jeu 3D interactif.</p>
+            <ul class="tags"><li>Unity</li></ul>
+          </article>
+          <article class="card">
+            
+            <h3>Site web d'agence de voyage</h3>
+            <p>Création d'une interface responsive et dynamique.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </article>
+          <article class="card">
+            
+            <h3>Site vitrine e-commerce</h3>
+            <p>Gestion des produits et panier d'achat.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </article>
+          <article class="card">
+            
+            <h3>Application de gestion de présence</h3>
+            <p>Suivi et enregistrement des présences.</p>
+            <ul class="tags"><li>.NET</li><li>C#</li></ul>
+          </article>
+          <article class="card">
+            
+            <h3>Conception d'une base de données</h3>
+            <p>Modélisation et mise en place d'un schéma relationnel complet.</p>
+            <ul class="tags"><li>SQL</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="video-titre">
+      <div class="container">
+        <h2 id="video-titre">Vidéo de démonstration</h2>
+        <figure>
+          <video controls preload="metadata" poster="assets/videos/demo-portfolio-poster.jpg" width="960" height="540">
+            <source src="assets/videos/demo-portfolio.mp4" type="video/mp4">
+            <track kind="subtitles" src="assets/videos/demo-portfolio.fr.vtt" srclang="fr" label="Français">
+            Votre navigateur ne peut pas lire cette vidéo.
+          </video>
+          <figcaption>Visite rapide du portfolio : accueil, parcours, projets et quiz.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pied de page commun ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="annee">2026</span> Sami Ben Ameur — Portfolio réalisé en HTML5, CSS3 et JavaScript, IIT Sfax, 2026-2027.</p>
+      <p><a href="https://www.linkedin.com/in/sami-benameur" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/benameursami408-hue" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>
